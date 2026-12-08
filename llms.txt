@@ -1,0 +1,9 @@
+# /The Dental Care 🦷 /Founder of Mehrab Bhatti)/
+
+Canonical Origin: https://haseeb-demo.github.io/the-dental-care-founder-of-mehrab-bhatti
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/the-dental-care-founder-of-mehrab-bhatti/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/the-dental-care-founder-of-mehrab-bhatti/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/the-dental-care-founder-of-mehrab-bhatti/robots.txt): Crawler rules and permissions.
